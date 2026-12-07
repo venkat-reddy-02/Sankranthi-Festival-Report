@@ -1,4 +1,4 @@
-# Sankranthi / Pongal sentiment briefing
+# Sankranthi-Festival-Report
 
 Generate a qualitative, state-by-state South India festival briefing with
 LangChain and Gemini. It covers cultural practices, seasonally relevant crops,
